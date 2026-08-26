@@ -129,7 +129,7 @@ spec:
         - name: caCertPath
           value: $(params.caCertPath)
     - name: reduce-snapshot
-      image: quay.io/konflux-ci/release-service-utils@sha256:52e87af53ca4c537894af6e4c228dd471f475de217fbd13b7cc1ce6747c37aed
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:42621225f71816b629463d5a04e6c3f9316ce0e5d47e3567855cc4fabd058008
       computeResources:
         limits:
           memory: 256Mi
